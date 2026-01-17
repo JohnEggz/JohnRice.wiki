@@ -1,1 +1,1 @@
-Dotfiles after fresh omarchy install. Someone else maintaining your rice, so you don't have to think about it is lovely
+Dotfiles after fresh omarchy install. Someone else maintaining your rice, so you don't have to think about it is lovely. Configure that damn chazmoi already
